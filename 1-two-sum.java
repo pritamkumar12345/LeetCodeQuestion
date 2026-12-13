@@ -17,7 +17,7 @@
 //     }
 // }
 
-// my easy method
+// my easy method=
 
 class Solution {
     public int[] twoSum(int[] nums, int target) {
