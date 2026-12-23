@@ -16,7 +16,6 @@
 //         return ans;   
 //     }
 // }
-
 // my easy method=
 
 class Solution {
